@@ -13,7 +13,7 @@
 |------|---------|
 | Samith Arigila | 22MI31035 |
 | Tharun Rega | 22MI31051 |
-| Vighnesh Yennam | 22AE100 |
+
 
 ---
 
